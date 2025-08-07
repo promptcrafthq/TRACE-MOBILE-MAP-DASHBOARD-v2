@@ -15,6 +15,8 @@ from enum import Enum
 import logging
 from math import radians, cos, sin, asin, sqrt
 import uuid
+import math
+import random
 
 # Import the Intelligent Lead Engine
 from intelligent_lead_engine import get_lead_engine, WeatherEvent, WeatherEventType, WeatherSeverity
